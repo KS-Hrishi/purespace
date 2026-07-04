@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies (not used, but future-proof)
+node_modules/
+
+# Netlify
+.netlify/
+
+# Logs & env
+*.log
+.env
+.env.*

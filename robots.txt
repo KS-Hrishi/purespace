@@ -1,0 +1,8 @@
+# robots.txt for PureSpace Facility Services
+# Allow all crawlers full access
+User-agent: *
+Allow: /
+
+# Block nothing sensitive on a static marketing site.
+# Point crawlers to the sitemap:
+Sitemap: https://www.purespacefacility.in/sitemap.xml
